@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="hdr" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#1565c0"/>
+      <stop offset="100%" style="stop-color:#1976d2"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" rx="8" fill="#f5f5f5"/>
+  <rect width="600" height="40" rx="8" fill="url(#hdr)"/>
+  <text x="20" y="27" fill="white" font-size="16" font-weight="bold" font-family="Arial">📱 二维码/条形码生成器 — 配置面板</text>
+  <!-- 生成模式 -->
+  <rect x="20" y="55" width="560" height="330" rx="6" fill="white" stroke="#ddd" stroke-width="1"/>
+  <text x="40" y="85" fill="#333" font-size="13" font-weight="bold" font-family="Arial">生成模式</text>
+  <rect x="40" y="93" width="180" height="28" rx="14" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5"/>
+  <text x="130" y="112" text-anchor="middle" fill="#1565c0" font-size="12" font-family="Arial">二维码 QR Code（免费）</text>
+  <rect x="230" y="93" width="180" height="28" rx="14" fill="#f5f5f5" stroke="#ccc" stroke-width="1"/>
+  <text x="320" y="112" text-anchor="middle" fill="#666" font-size="12" font-family="Arial">条形码 Barcode（Pro）</text>
+  <!-- 内容字段 -->
+  <text x="40" y="155" fill="#333" font-size="13" font-weight="bold" font-family="Arial">内容字段</text>
+  <rect x="40" y="163" width="240" height="32" rx="4" fill="#fafafa" stroke="#ddd" stroke-width="1"/>
+  <text x="50" y="184" fill="#333" font-size="13" font-family="Arial">产品链接</text>
+  <polygon points="268,175 278,175 273,183" fill="#666"/>
+  <!-- 纠错等级 -->
+  <text x="40" y="220" fill="#333" font-size="13" font-weight="bold" font-family="Arial">纠错等级</text>
+  <rect x="40" y="228" width="80" height="28" rx="14" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5"/>
+  <text x="80" y="247" text-anchor="middle" fill="#1565c0" font-size="12" font-family="Arial">M (15%)</text>
+  <rect x="130" y="228" width="70" height="28" rx="14" fill="#f5f5f5" stroke="#ccc" stroke-width="1"/>
+  <text x="165" y="247" text-anchor="middle" fill="#666" font-size="12" font-family="Arial">L (7%)</text>
+  <rect x="210" y="228" width="70" height="28" rx="14" fill="#f5f5f5" stroke="#ccc" stroke-width="1"/>
+  <text x="245" y="247" text-anchor="middle" fill="#666" font-size="12" font-family="Arial">Q (25%)</text>
+  <rect x="290" y="228" width="70" height="28" rx="14" fill="#f5f5f5" stroke="#ccc" stroke-width="1"/>
+  <text x="325" y="247" text-anchor="middle" fill="#666" font-size="12" font-family="Arial">H (30%)</text>
+  <!-- 输出格式 -->
+  <text x="40" y="295" fill="#333" font-size="13" font-weight="bold" font-family="Arial">输出格式</text>
+  <rect x="40" y="303" width="140" height="28" rx="14" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5"/>
+  <text x="110" y="322" text-anchor="middle" fill="#1565c0" font-size="12" font-family="Arial">SVG + Unicode</text>
+  <rect x="190" y="303" width="110" height="28" rx="14" fill="#f5f5f5" stroke="#ccc" stroke-width="1"/>
+  <text x="245" y="322" text-anchor="middle" fill="#666" font-size="12" font-family="Arial">仅 SVG</text>
+  <rect x="310" y="303" width="150" height="28" rx="14" fill="#f5f5f5" stroke="#ccc" stroke-width="1"/>
+  <text x="385" y="322" text-anchor="middle" fill="#666" font-size="12" font-family="Arial">仅 Unicode</text>
+  <!-- 分隔线 -->
+  <line x1="40" y1="348" x2="560" y2="348" stroke="#eee" stroke-width="1"/>
+  <!-- 提示 -->
+  <text x="40" y="370" fill="#999" font-size="12" font-family="Arial">💡 免费生成黑白二维码，支持SVG矢量图和Unicode字符画</text>
+</svg>

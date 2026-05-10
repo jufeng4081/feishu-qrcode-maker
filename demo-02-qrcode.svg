@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420">
+  <defs>
+    <linearGradient id="hdr" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#1565c0"/>
+      <stop offset="100%" style="stop-color:#1976d2"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="420" rx="8" fill="#f5f5f5"/>
+  <rect width="600" height="40" rx="8" fill="url(#hdr)"/>
+  <text x="20" y="27" fill="white" font-size="16" font-weight="bold" font-family="Arial">📱 二维码生成演示 — URL 转 QR Code</text>
+  <!-- 输入 -->
+  <rect x="20" y="55" width="560" height="50" rx="6" fill="white" stroke="#ddd" stroke-width="1"/>
+  <text x="35" y="75" fill="#666" font-size="11" font-family="Arial">输入内容：</text>
+  <rect x="100" y="63" width="460" height="28" rx="4" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="110" y="83" fill="#1565c0" font-size="13" font-family="monospace">https://www.example.com/product/12345</text>
+  <!-- 箭头 -->
+  <text x="290" y="125" text-anchor="middle" fill="#1565c0" font-size="20" font-family="Arial">⬇</text>
+  <!-- 输出 -->
+  <rect x="20" y="140" width="560" height="265" rx="6" fill="white" stroke="#ddd" stroke-width="1"/>
+  <text x="35" y="162" fill="#666" font-size="11" font-family="Arial">输出（SVG + Unicode 模式）：</text>
+  <!-- SVG 预览区域 -->
+  <rect x="35" y="172" width="530" height="218" rx="4" fill="#fafafa" stroke="#eee" stroke-width="1"/>
+  <text x="50" y="195" fill="#333" font-size="14" font-weight="bold" font-family="Arial">📱 二维码生成成功</text>
+  <line x1="50" y1="203" x2="520" y2="203" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="50" y="222" fill="#555" font-size="12" font-family="monospace">内容: https://www.example.com/product/12345</text>
+  <text x="50" y="242" fill="#555" font-size="12" font-family="monospace">纠错: 中 (M, ~15%)</text>
+  <line x1="50" y1="252" x2="520" y2="252" stroke="#e0e0e0" stroke-width="1" stroke-dasharray="4,4"/>
+  <!-- Unicode QR码示例 -->
+  <text x="50" y="272" fill="#333" font-size="13" font-weight="bold" font-family="Arial">🖨️ Unicode 字符画：</text>
+  <text x="50" y="295" fill="#555" font-size="10" font-family="monospace">████████████████████ ██</text>
+  <text x="50" y="310" fill="#555" font-size="10" font-family="monospace">██  ██  ██████  ████</text>
+  <text x="50" y="325" fill="#555" font-size="10" font-family="monospace">██ ██████  ██  ██  ██</text>
+  <text x="50" y="340" fill="#555" font-size="10" font-family="monospace">██    ██    ████████</text>
+  <text x="50" y="355" fill="#555" font-size="10" font-family="monospace">████  ██████    ██  ██</text>
+  <text x="50" y="370" fill="#555" font-size="10" font-family="monospace">████████████████████</text>
+  <!-- SVG 标签 -->
+  <text x="350" y="272" fill="#333" font-size="13" font-weight="bold" font-family="Arial">📄 SVG 代码：</text>
+  <text x="350" y="295" fill="#999" font-size="10" font-family="monospace">&lt;svg xmlns=</text>
+  <text x="350" y="310" fill="#999" font-size="10" font-family="monospace">"http://www.w3.</text>
+  <text x="350" y="325" fill="#999" font-size="10" font-family="monospace">org/2000/svg"&gt;</text>
+  <text x="350" y="340" fill="#999" font-size="10" font-family="monospace">  &lt;rect /&gt;</text>
+  <text x="350" y="355" fill="#999" font-size="10" font-family="monospace">  &lt;path /&gt;</text>
+  <text x="350" y="370" fill="#999" font-size="10" font-family="monospace">&lt;/svg&gt;</text>
+</svg>
